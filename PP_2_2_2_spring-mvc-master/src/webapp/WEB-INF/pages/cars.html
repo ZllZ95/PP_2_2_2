@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Cars</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+</head>
+<body>
+<h1 th:text="${result}"/>
+<table class="table table-bordered">
+    <thead>
+    <tr>
+
+        <th scope="col">Model</th>
+        <th scope="col">Color</th>
+        <th scope="col">Year</th>
+    </tr>
+    </thead>
+<tbody>
+<tr th:each="car : ${cars}">
+    <td th:text="${car.model}"/>
+    <td th:text="${car.color}"/>
+    <td th:text="${car.year}"/>
+</tbody>
+</table>
+
+</body>
+
+</html>
